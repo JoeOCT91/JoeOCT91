@@ -15,10 +15,11 @@ I'm an iOS engineer with six years of building native apps in Swift, SwiftUI and
 
 ### Open source
 
-- **Waypoint** · Typed, testable navigation for iOS. [Docs](https://waypoint-docs-9zj.pages.dev/)
+- **Understudy** · Swift macros that write test doubles, with call-recording spies, a test clock and sample values. [Repo](https://github.com/joeoct-oss/Understudy) · [Docs](https://swiftpackageindex.com/joeoct-oss/Understudy/documentation)
 - **Lightfold** · Overlay engine for iOS. Galleries, menus and toasts that grow out of the view they belong to and return to it.
+- **Waypoint** · Typed, testable navigation for iOS. [Docs](https://waypoint-docs-9zj.pages.dev/)
 
-Both are MIT and in development. The code opens here when they're ready.
+All three are MIT. Understudy is released, and Lightfold and Waypoint are in development. Their code opens here when they're ready.
 
 ### Toolbox
 
