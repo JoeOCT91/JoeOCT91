@@ -61,7 +61,7 @@ All three are MIT. Understudy is released, and Lightfold and Waypoint are in dev
 Open for consulting.
 
 <p>
-  <a href="https://cal.com/yousefmohamed/consult"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-call-dark.svg"><img alt="Book a 30-minute call" src="assets/btn-call-light.svg" height="44"></picture></a>&nbsp;
-  <a href="https://yousefmohamed.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-site-dark.svg"><img alt="yousefmohamed.com" src="assets/btn-site-light.svg" height="44"></picture></a>&nbsp;
-  <a href="https://linkedin.com/in/joeoct91"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-dark.svg"><img alt="LinkedIn" src="assets/btn-linkedin-light.svg" height="44"></picture></a>
+  <a href="https://cal.com/yousefmohamed/consult"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-call-dark.svg"><img alt="Book a 30-minute call" src="assets/btn-call-light.svg" height="38"></picture></a>&nbsp;
+  <a href="https://yousefmohamed.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-site-dark.svg"><img alt="yousefmohamed.com" src="assets/btn-site-light.svg" height="38"></picture></a>&nbsp;
+  <a href="https://linkedin.com/in/joeoct91"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-dark.svg"><img alt="LinkedIn" src="assets/btn-linkedin-light.svg" height="38"></picture></a>
 </p>
