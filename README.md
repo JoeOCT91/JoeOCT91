@@ -9,34 +9,12 @@ I'm an iOS engineer with six years of building native apps in Swift, SwiftUI and
 
 ### Work
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>Boutiqaat</h4>
-      <sub><code>SENIOR iOS ENGINEER</code></sub>
-      <p>The production iOS app, from analytics and layout to Liquid Glass on iOS 26.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h4>Pleny</h4>
-      <sub><code>iOS ENGINEER</code></sub>
-      <p>I wrote the first commit and the modular architecture, and I've worked on every critical part of the app since, from the feed and stories to media and CI.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>bzaaarz at Bazzar Gate</h4>
-      <sub><code>iOS ENGINEER</code></sub>
-      <p>Bazzar Gate's e-commerce app in Kuwait, rebuilt from UIKit to SwiftUI on a clean, modular architecture, with an automated Xcode Cloud pipeline.</p>
-      <a href="https://apps.apple.com/kw/app/bzaaarz/id6448076974">App Store</a>
-    </td>
-    <td width="50%" valign="top">
-      <h4>Hassan Tarabih</h4>
-      <sub><code>SOLE iOS DEVELOPER</code></sub>
-      <p>An iOS app for a law lecturer's students, with video lectures, in-app PDFs and course subscriptions in Arabic and English. On the App Store since 2023.</p>
-      <a href="https://apps.apple.com/eg/app/hassan-tarabih/id6473123856">App Store</a>
-    </td>
-  </tr>
-</table>
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-boutiqaat-dark.svg"><img alt="Boutiqaat. Senior iOS Engineer. The production iOS app, from analytics and layout to Liquid Glass on iOS 26." src="assets/work-boutiqaat-light.svg" width="49%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-pleny-dark.svg"><img alt="Pleny. iOS Engineer. I wrote the first commit and the modular architecture, and I've worked on every critical part of the app since, from the feed and stories to media and CI." src="assets/work-pleny-light.svg" width="49%"></picture>
+  <a href="https://apps.apple.com/kw/app/bzaaarz/id6448076974"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-bzaaarz-dark.svg"><img alt="bzaaarz at Bazzar Gate. iOS Engineer. Bazzar Gate's e-commerce app in Kuwait, rebuilt from UIKit to SwiftUI on a clean, modular architecture, with an automated Xcode Cloud pipeline. App Store." src="assets/work-bzaaarz-light.svg" width="49%"></picture></a>
+  <a href="https://apps.apple.com/eg/app/hassan-tarabih/id6473123856"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-hassan-dark.svg"><img alt="Hassan Tarabih. Sole iOS developer. An iOS app for a law lecturer's students, with video lectures, in-app PDFs and course subscriptions in Arabic and English. On the App Store since 2023. App Store." src="assets/work-hassan-light.svg" width="49%"></picture></a>
+</p>
 
 ### Open source
 
